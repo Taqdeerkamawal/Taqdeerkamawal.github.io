@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+    }
+    
+    body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    padding:20px;
+    text-align:center;
+    color:white;
+    }
+    
+    .logo{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    position:absolute;
+    left:20px;
+    top:20px;
+    border:2px solid white;
+    object-fit:cover;
+    }
+    
+    .main-title{
+    margin-bottom:20px;
+    font-size:34px;
+    }
+    
+    .main-layout{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    }
+    
+    .weather-box{
+    width:380px;
+    padding:25px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    }
+    
+    .search-box{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+    }
+    
+    .search-box input{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    }
+    
+    .search-box button{
+    width:55px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    font-size:18px;
+    }
+    
+    .weather-info img{
+    width:90px;
+    }
+    
+    .temp{
+    font-size:50px;
+    font-weight:bold;
+    }
+    
+    .details{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+    }
+    
+    .card{
+    flex:1;
+    padding:15px;
+    background:rgba(255,255,255,0.12);
+    border-radius:15px;
+    }
+    
+    .side-cards{
+    display:grid;
+    grid-template-columns:repeat(2,170px);
+    gap:12px;
+    }
+    
+    .city-card{
+    width:170px;
+    padding:12px;
+    background:rgba(255,255,255,0.12);
+    border-radius:15px;
+    cursor:pointer;
+    }
+    
+    .city-card img{
+    width:50px;
+    }
+    
+    footer{
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+    }
+    
+    
